@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هفته‌نگار</title>
+  <link rel="stylesheet" href="Haftehnegar.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="top">
+      <div class="brand">
+        <div class="logo">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div>
+          <h1>هفته‌نگار</h1>
+          <p>پیگیری عادت‌های هفتگی</p>
+        </div>
+      </div>
+      <span class="date-box" id="week-date"></span>
+    </header>
+
+    <section class="stats">
+      <div class="card progress-card">
+        <p>پیشرفت هفته</p>
+        <h2 id="total-percent">۰٪</h2>
+        <p id="total-ticks"></p>
+        <div class="bar">
+          <div id="bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <p>بهترین زنجیره</p>
+        <h2 id="best-streak">۰</h2>
+        <p>روز پیاپی</p>
+      </div>
+
+      <div class="card today-card">
+        <p>تیک‌های امروز</p>
+        <h2 id="today-count">۰</h2>
+        <p id="today-text"></p>
+      </div>
+    </section>
+
+    <form id="habit-form" class="add-form">
+      <input type="text" id="habit-input" placeholder="عادت تازه؛ مثلاً ۳۰ دقیقه مطالعه">
+      <button type="submit">+ افزودن</button>
+    </form>
+    <p id="error-text"></p>
+
+    <main class="board">
+      <div id="habit-list"></div>
+      <div class="board-footer">
+        <button type="button" id="reset-btn">پاک کردن همه</button>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="Haftehnegar.js"></script>
+</body>
+</html>
