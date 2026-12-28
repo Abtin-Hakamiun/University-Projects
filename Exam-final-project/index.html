@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لیست مطالعه</title>
+  <link rel="stylesheet" href="ketab.css">
+</head>
+<body>
+  <div class="box">
+    <h1>لیست مطالعه</h1>
+
+    <div class="stats">
+      <div class="card">می خواهم بخوانم <b id="c-want">0</b></div>
+      <div class="card">در حال خواندن <b id="c-read">0</b></div>
+      <div class="card">خوانده شده <b id="c-done">0</b></div>
+    </div>
+
+    <div class="panel">
+      <form id="form">
+        <input id="title" placeholder="نام کتاب" required>
+        <input id="author" placeholder="نویسنده" required>
+        <button>افزودن</button>
+      </form>
+
+      <input id="search" placeholder="جستجو...">
+
+      <div class="filters">
+        <button class="f active" data-f="all">همه</button>
+        <button class="f" data-f="want">می‌خواهم بخوانم</button>
+        <button class="f" data-f="reading">در حال خواندن</button>
+        <button class="f" data-f="done">خوانده شده</button>
+      </div>
+
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <script src="ketab.js"></script>
+</body>
+</html>
